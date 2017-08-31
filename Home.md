@@ -1,1 +1,5 @@
-Welcome to the course-android-kmitl wiki!
+## Lab03 Note
+* เขียนแอพบนหลักการ MVC ที่มีการแยกส่วนของ model view และ controller ออกจากกันอย่างเป็นระบบ
+* จาก Workshop ในห้องเบื้องต้นทำให้เห็นภาพของ MVC ในการนำมาใช้เขียน Application อย่างคร่าว ๆ
+* ได้มีการเรียนรู้หลังจาก Workshop in class ทำความเข้าใจ MVC จาก Code ที่ได้เขียนตามตอนใน Workshop in class
+* จากการเข้าใจเบื้องต้น ได้มีการปรับปรุงและปรับแต่ง Code เพื่อให้ทำงานได้ตามโจทย์ที่กำหนดไว้
